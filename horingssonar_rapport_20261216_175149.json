@@ -1,0 +1,44 @@
+{
+  "tidspunkt": "2026-12-16T17:51:49.986964",
+  "signaler": [
+    {
+      "type": "horing",
+      "kilde": "Regjeringen.no (alle departement)",
+      "kategori": "helse_og_omsorgstjenester",
+      "tittel": "Høring – Utvidelse av innholdet i barneomsorgsattesten etter politiregisterloven § 39 og politiattester etter helse- og omsorgstjenesteloven § 5-4 m.m.",
+      "url": "https://www.regjeringen.no/no/dokumenter/horing-utvidelse-av-innholdet-i-barneomsorgsattesten-etter-politiregisterloven-39-og-politiattester-etter-helse-og-omsorgstjenesteloven-5-4-m.m/id3197485/?utm_source=regjeringen.no&utm_medium=rss",
+      "sammendrag": "Justis- og beredskapsdepartementet sender med dette på høring forslag til utvidelse av hvilke lovbrudd som skal anmerkes på barneomsorgsattester og på politiattester som kreves av personer som utfører kommunale helse- og omsorgstjenester.",
+      "keywords": [
+        "helse- og omsorgstjenesteloven"
+      ],
+      "prioritet": 3,
+      "sannsynlighet": "Medium",
+      "konsekvens": "Høy",
+      "tidshorisont": "1-3 år",
+      "deadline": "",
+      "publisert": null
+    },
+    {
+      "type": "horing",
+      "kilde": "Utdanningsdirektoratet (Udir)",
+      "kategori": "likestilling_og_rettigheter",
+      "tittel": "Justering av innhold i læreplanene for kunst og håndverk og duodji/duodje/duedtie",
+      "url": "https://hoering.udir.no/hoering/4073",
+      "sammendrag": "Utdanningsdirektoratet (Udir) sender på høring forslag til justeringer i læreplanene for kunst og håndverk og duodji/duodje/duedtie (duodji). Bakgrunnen er oppdrag 2026-01 fra Kunnskapsdepartementet om å justere læreplanen i kunst og håndverk slik at den blir bedre tilpasset elever med synsnedsettel",
+      "keywords": [
+        "tilgjengelighet"
+      ],
+      "prioritet": 3,
+      "sannsynlighet": "Medium",
+      "konsekvens": "Medium",
+      "tidshorisont": "<1 år",
+      "deadline": "",
+      "publisert": null
+    }
+  ],
+  "feil": [],
+  "statistikk": {
+    "signaler_funnet": 2,
+    "kilder_sjekket": 6
+  }
+}
